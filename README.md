@@ -69,8 +69,27 @@ npm run build
 - Keyboard sounds from [Mechvibes](https://mechvibes.com) by Hai Nguyen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cut into single keys.
 - Smooth scrolling by [Lenis](https://github.com/darkroomengineering/lenis) (MIT).
 
-## Contact
+## Help or ideas
 
-Found a problem or have an idea? codinghahahahaahhaa@gmail.com
+Found a problem or have an idea? Write to **[codinghahahahaahhaa@gmail.com](mailto:codinghahahahaahhaa@gmail.com?subject=howLLMworks)**.
 
-Made by **Manav Swarnkar**
+## Work with me
+
+I'm Manav, a Computer Science and AI student. I build websites and Mac apps. This site is one of them.
+
+Want a website or an app of your own, or need help with one? This is how it goes:
+
+1. **You tell me your idea.** What it should do, who it is for, and any site or app you like the feel of.
+2. **We agree on the plan.** What I will make, the price and the date, before any work starts.
+3. **I build it and show you.** You try it and tell me what to change.
+4. **It goes live when you say yes.**
+
+Write to **[manav.swarnkar.27@gmail.com](mailto:manav.swarnkar.27@gmail.com?subject=Work%20with%20me)**. A few lines about your idea are enough to start.
+
+---
+
+<div align="center">
+
+Made by **[Manav Swarnkar](https://github.com/JOYYBOYY56)**
+
+</div>
