@@ -1,4 +1,3 @@
-import cutFrag from './shaders/cut.frag';
 import fieldFrag from './shaders/field.frag';
 
 export type RGB = [number, number, number];
@@ -22,24 +21,6 @@ function program(cv: HTMLCanvasElement, frag: string) {
   const at = new Map<string, WebGLUniformLocation | null>();
   const u = (n: string) => { if (!at.has(n)) at.set(n, gl.getUniformLocation(pr, n)); return at.get(n)!; };
   return { gl, u, draw: () => { gl.viewport(0, 0, cv.width, cv.height); gl.drawArrays(gl.TRIANGLES, 0, 3); } };
-}
-
-/** Mixes the old and the new picture with one of the cuts. */
-export function cutter(cv: HTMLCanvasElement) {
-  const p = program(cv, cutFrag);
-  if (!p) return null;
-  const { gl, u } = p, tex = [0, 1].map(i => {
-    const t = gl.createTexture()!; gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t);
-    for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
-    return t;
-  });
-  gl.uniform1i(u('uNew'), 0); gl.uniform1i(u('uOld'), 1);
-  const put = (i: number, src: HTMLCanvasElement) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, tex[i]); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, src); };
-  const set = (mode: number, prog: number, seed: number, blue: RGB, ink: RGB) => {
-    gl.uniform1i(u('uMode'), mode); gl.uniform1f(u('uP'), prog); gl.uniform1f(u('uSeed'), seed);
-    gl.uniform2f(u('uRes'), cv.width, cv.height); gl.uniform3fv(u('uBlue'), blue); gl.uniform3fv(u('uInk'), ink); p.draw();
-  };
-  return { put, set };
 }
 
 export function field(cv: HTMLCanvasElement) {

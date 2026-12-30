@@ -2,13 +2,15 @@
 
 **You type a sentence. The AI answers. What happens in between?**
 
-This website shows you, step by step, with your own words.
+This website shows you, step by step, with your own words. Type a sentence on the first screen and see the real numbers GPT-5 turns it into.
 
 ### [Open the live site](https://howllmworks-vert.vercel.app)
 
 ![The start of the site](docs/home.png)
 
 ## What you can do
+
+![A sentence cut into pieces, each with its GPT-5 number](docs/numbers.png)
 
 | Step | What it shows | Try this |
 | --- | --- | --- |
@@ -17,7 +19,7 @@ This website shows you, step by step, with your own words.
 | **3. Vectors and attention** | Where each word sits, and which words it looks at | Drag the 3D graphs, press a word |
 | **4. Next word** | How the AI picks what comes next | Move the temperature and let it write |
 
-Not sure where to begin? Press **Show me how it works** and the site gives you a tour.
+Not sure where to begin? Scroll down a little and press **Show me how it works** for a guided tour.
 
 ![Words as points in space](docs/graphs.png)
 
@@ -35,17 +37,17 @@ Everything runs in your browser. Nothing you type is sent anywhere. There are no
 
 | Part | Made with |
 | --- | --- |
-| Intro animation, music, scrolling | TypeScript, Canvas, Web Audio |
-| Live background and cutting effects | GLSL shaders (WebGL) |
+| Opening, titles, sounds, scrolling | TypeScript, Canvas, Web Audio |
+| Live background | GLSL shaders (WebGL) |
 | Vocabulary, tokenizer and the small model | JavaScript |
 | Page and design | HTML and CSS |
 | Packing the vocabularies | Python |
 
-A detail you might miss: the tune in the intro is played from the real GPT-5 token numbers of "tell me a story".
+The numbers in the opening are the real GPT-5 token numbers of "tell me a story".
 
 ```
 index.html     the page
-src/           the code: animation, sound, shaders, small model, styles
+src/           the code: titles, sound, shaders, small model, styles
 vocab/         the real vocabularies, packed small
 tools/         the Python script that packs them
 assets/        the built files the page loads
@@ -65,7 +67,6 @@ npm run build
 ## Credits
 
 - Keyboard sounds from [Mechvibes](https://mechvibes.com) by Hai Nguyen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cut into single keys.
-- The narrator's voice is made with [Kokoro-82M](https://github.com/hexgrad/kokoro), an open AI voice (Apache 2.0).
 - Smooth scrolling by [Lenis](https://github.com/darkroomengineering/lenis) (MIT).
 
 ## Contact
