@@ -4,7 +4,7 @@
 
 This website shows you, step by step, with your own words. Type a sentence on the first screen and see the real numbers GPT-5 turns it into.
 
-### [Open the live site](https://howllmworks-vert.vercel.app)
+<a href="https://howllmworks-vert.vercel.app"><img src="docs/button-live.svg" height="44" alt="Open the live site"></a>&nbsp;&nbsp;<a href="#work-with-me"><img src="docs/button-work.svg" height="44" alt="Work with me"></a>&nbsp;&nbsp;<a href="#help-or-ideas"><img src="docs/button-bug.svg" height="44" alt="Report a bug"></a>
 
 ![The start of the site](docs/home.png)
 
